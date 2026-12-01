@@ -1,31 +1,19 @@
-import { StyleSheet, Text, View } from "react-native";
-import { profileTokens } from "../theme/profileTokens";
+import { Image, StyleSheet } from "react-native";
 
 export const ProfileAvatar = () => (
-  <View
-    accessible
-    accessibilityRole="image"
-    accessibilityLabel="Foto de perfil de Sadeq Hossen"
+  <Image
+    source={require("../../assets/images/profile-avatar.png")}
     style={styles.avatar}
-  >
-    <Text style={styles.initials} accessibilityElementsHidden>
-      SH
-    </Text>
-  </View>
+    resizeMode="cover"
+    accessible
+    accessibilityLabel="Foto de perfil de Sadeq Hossen"
+  />
 );
 
 const styles = StyleSheet.create({
   avatar: {
     width: 42,
     height: 42,
-    alignItems: "center",
-    justifyContent: "center",
-    borderRadius: profileTokens.radius.avatar,
-    backgroundColor: "#E8EDF2",
-  },
-  initials: {
-    color: profileTokens.color.text,
-    fontSize: 13,
-    fontWeight: "700",
+    borderRadius: 4,
   },
 });
